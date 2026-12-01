@@ -1,5 +1,9 @@
 # Portfólio de Marcos Vinicius
 
+<p align="center">
+  <img src="./public/og.png" alt="Logo do projeto" width="300"/>
+</p>
+
 Portfólio de desenvolvedor full-stack, em português e inglês, feito com **Next.js 16, React 19 e TypeScript**.
 É um site 100% estático (`output: "export"`): o build gera a pasta `out/`, que roda em qualquer hospedagem.
 
