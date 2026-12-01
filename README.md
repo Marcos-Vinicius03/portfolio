@@ -1,7 +1,7 @@
 # Portfólio de Marcos Vinicius
 
 <p align="center">
-  <img src="./public/og.png" alt="Logo do projeto" width="300"/>
+  <img src="./public/og.png" alt="Logo do projeto" width="800"/>
 </p>
 
 Portfólio de desenvolvedor full-stack, em português e inglês, feito com **Next.js 16, React 19 e TypeScript**.
